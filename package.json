@@ -1,0 +1,13 @@
+{
+  "name": "prepai",
+  "private": true,
+  "description": "PrepAI – upload a CV, practice with AI-generated quizzes (mini-projet IA for Software Engineering)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n api,web -c blue,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
